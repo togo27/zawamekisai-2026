@@ -1,1 +1,0 @@
-# zawamekisai-2026
